@@ -104,6 +104,7 @@ Frameworks for building custom harnesses. Following the principle that "fewer to
 - [EvoMap Evolver](https://github.com/EvoMap/evolver) — Genome Evolution Protocol (GEP) engine for agent self-evolution. Applies evolutionary algorithms to optimize agent behavior and harness configuration over time.
 - [Compound Engineering Plugin](https://github.com/EveryInc/compound-engineering-plugin) — Cross-agent standardized plugin for Claude Code, Codex, and Cursor. Unified harness interface across multiple coding agents.
 - [get-shit-done](https://github.com/gsd-build/get-shit-done) — Meta-prompting and context engineering system for Claude Code. Structures work as milestone→phase→plan with progressive context delivery.
+- [CADground](https://github.com/flatlogic/cadground) — Open-source 3D agent harness for real-world scans, with a shared workspace, virtual camera, source measurements and editable CAD tools exposed through MCP.
 
 ## Agent Runtimes
 
