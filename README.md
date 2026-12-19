@@ -72,6 +72,7 @@ Orchestrators solve the throughput problem: at high agent velocity, you need par
 - [Gas Town](https://github.com/gastownhall/gastown) — Steve Yegge's multi-agent workspace manager. Docker-based with a "Mayor" orchestrator that distributes work as "beads" across agent "convoys." Includes web dashboard, git worktree isolation, and hook-based work state management.
 - [Octogent](https://github.com/hesamsheikh/octogent) — Claude Code multi-agent orchestration dashboard. Humans control worker agents directly from the orchestration layer with real-time visibility into parallel execution.
 - [Trellis](https://github.com/mindfold-ai/trellis) — Git worktree-based multi-agent parallel harness. Isolates agents into separate worktrees for clean concurrent execution.
+- [awman](https://github.com/prettysmartdev/awman) — Agent Workflow Manager: runs Claude Code, Codex or Copilot agents in isolated containers from issue to merged PR, with projects that span repositories.
 
 ## Task Runners
 
@@ -104,6 +105,7 @@ Frameworks for building custom harnesses. Following the principle that "fewer to
 - [EvoMap Evolver](https://github.com/EvoMap/evolver) — Genome Evolution Protocol (GEP) engine for agent self-evolution. Applies evolutionary algorithms to optimize agent behavior and harness configuration over time.
 - [Compound Engineering Plugin](https://github.com/EveryInc/compound-engineering-plugin) — Cross-agent standardized plugin for Claude Code, Codex, and Cursor. Unified harness interface across multiple coding agents.
 - [get-shit-done](https://github.com/gsd-build/get-shit-done) — Meta-prompting and context engineering system for Claude Code. Structures work as milestone→phase→plan with progressive context delivery.
+- [aw](https://github.com/prettysmartdev/aw) — Harness framework: build a different harness per job from stackable Wasm hooks (model, tools, gates, context) written with aw-sdk.
 
 ## Agent Runtimes
 
