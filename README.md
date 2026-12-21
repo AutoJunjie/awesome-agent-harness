@@ -85,6 +85,7 @@ Task runners bridge the gap between issue trackers and coding agents. They embod
 - [Dexto](https://github.com/truffle-ai/dexto) — Coding agent and general agent harness for building agentic applications.
 - [Claude World](https://claudeworld.ai/) — SaaS for leading Claude Code like a team director. Task-to-PR pipeline with built-in orchestration and monitoring.
 - [ralph](https://github.com/snarktank/ralph) — PRD-driven autonomous agent loop. Runs until all PRD items are completed, bridging spec-to-execution for single-agent workflows.
+- [i247](https://github.com/maddevsio/i247) — Software delivery factory running inside an agent development environment (T3 Code or Orca) that carries approved GitHub issues through implementation, local checks, exact-candidate CI, and independent review to guarded PR delivery.
 
 ## Agent Harness Frameworks
 
