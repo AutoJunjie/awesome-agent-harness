@@ -119,6 +119,7 @@ The persistent infrastructure layer. Agent runtimes give coding agents long-runn
 Agents that run across sessions need persistent memory and shared knowledge. These tools solve the "context cliff" problem — without them, every new session starts from zero.
 
 - [claude-mem](https://github.com/thedotmack/claude-mem) — Automatic session capture with AI compression and injection into future sessions. Solves the stateless-agent problem by giving Claude Code persistent memory across runs.
+- [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) — Open-source (MIT) local-first MCP persona server sharing isolated `AGENTS.md`, `SKILL.md` skills, files, and private notes across coding agents.
 - [cq](https://github.com/nicholasgasior/cq) — Mozilla developer project enabling AI coding agents to share learned knowledge. A commons where agents deposit and retrieve solutions, avoiding redundant problem-solving. Has Claude Code and OpenCode plugins.
 - [Honcho](https://github.com/plastic-labs/honcho) — Agent state memory library. Provides the persistence layer for stateful agents — session history, user context, and learned preferences.
 - [Hindsight](https://github.com/vectorize-io/hindsight) — Agent memory that learns. Automatically captures, indexes, and retrieves agent execution history to improve future task performance.
